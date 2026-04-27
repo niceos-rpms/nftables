@@ -1,0 +1,202 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://netfilter.org/projects/nftables"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-only"
+          }
+        }
+      ],
+      "name": "nftables",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "nftables"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.1.6-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "e8577705f4e3750c0ce4d5ab44eacaa77c781a271851f76a72644ac111a71ec7"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "b1c85cd7e03fae3062c38a48911e066a90356e0d85559aa53832145510d2ba67"
+        }
+      ],
+      "purl": "pkg:rpm/nftables@1.1.6-1",
+      "type": "library",
+      "version": "1.1.6-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "372931bda8556b310636a2f9020adc710f9bab66f47efe0ce90bff800ac2530c"
+        }
+      ],
+      "name": "nftables-1.1.6.tar.xz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://www.netfilter.org/pub/nftables/nftables-1.1.6.tar.xz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "nftables-1.1.6.tar.xz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "7ba669393cbf878df73e3d072fc3db589fd54d18d1bcd3c6fa868c0c329268ec"
+        }
+      ],
+      "name": "nftables.service",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "1"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://raw.githubusercontent.com/vmware/photon/refs/heads/master/SPECS/nftables/nftables.service"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "nftables.service"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "ff0629fd44df524b656e50c06478ff810c7180f52d69440f4ad8092f63bed322"
+        }
+      ],
+      "name": "nftables.conf",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "2"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://raw.githubusercontent.com/vmware/photon/refs/heads/master/SPECS/nftables/nftables.conf"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "nftables.conf"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "5ddd9f844c8dce7383153c64770053dd128ebe4164cdbe6a42bfec163c98fa58"
+        }
+      ],
+      "name": "nft_ruleset_niceos.nft",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "3"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "nft_ruleset_niceos.nft"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "nft_ruleset_niceos.nft"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://netfilter.org/projects/nftables"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-only"
+          }
+        }
+      ],
+      "name": "nftables",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "nftables"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.1.6-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "e8577705f4e3750c0ce4d5ab44eacaa77c781a271851f76a72644ac111a71ec7"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "b1c85cd7e03fae3062c38a48911e066a90356e0d85559aa53832145510d2ba67"
+        }
+      ],
+      "purl": "pkg:rpm/nftables@1.1.6-1",
+      "type": "library",
+      "version": "1.1.6-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

@@ -1,0 +1,62 @@
+#!/usr/sbin/nft -f
+
+# Базовый набор правил для NiceOS.
+
+table inet firewall {
+
+    chain inbound {
+
+      # По умолчанию сбрасывать весь трафик, если он не соответствует
+      # критериям, указанным в следующих правилах.
+        type filter hook input priority 0; policy drop;
+
+        # --- ОБЩИЙ ТРАФИК ----------------------------------------------------
+
+        # Разрешить трафик для установленных и связанных соединений.
+        ct state established,related accept
+
+        # Сбрасывать недействительные пакеты.
+        ct state invalid drop
+
+        # Разрешить трафик через loopback-интерфейс.
+        iifname lo accept
+
+        # Разрешить весь ICMP и IGMP трафик, но ограничить частоту
+        # для предотвращения некоторых видов атак на основе потока.
+        ip protocol icmp limit rate 4/second accept
+        ip6 nexthdr ipv6-icmp limit rate 4/second accept
+        ip protocol igmp limit rate 4/second accept
+
+        # --- СПЕЦИФИЧЕСКИЙ ТРАФИК ---------------------------------------------
+
+        # Разрешить SSH на порту 22.
+        tcp dport 22 accept
+
+        # Разрешить HTTP(S).
+        # -- Из любого источника
+        tcp dport { http, https } accept
+        udp dport { http, https } accept
+
+        # Логирование
+        # log prefix "[nftables] Inbound Denied: " flags all counter drop
+
+    }
+
+    chain forward {
+
+        # Сбрасывать весь трафик (если это не маршрутизатор)
+        type filter hook forward priority 0; policy drop;
+
+        # Раскомментируйте для включения логирования
+        # log prefix "[nftables] Forward Denied: " flags all counter drop
+
+    }
+
+    chain outbound {
+
+        # Разрешить весь исходящий трафик
+        type filter hook output priority 0; policy accept;
+
+    }
+
+}

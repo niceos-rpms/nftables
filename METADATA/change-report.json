@@ -1,0 +1,66 @@
+{
+  "actions": [],
+  "diff": {
+    "package": "nftables",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": false,
+        "new": "1.1.6-1",
+        "old": "1.1.6-1"
+      },
+      "name": {
+        "changed": false,
+        "new": "nftables",
+        "old": "nftables"
+      },
+      "release": {
+        "changed": false,
+        "new": "1",
+        "old": "1"
+      },
+      "version": {
+        "changed": false,
+        "new": "1.1.6",
+        "old": "1.1.6"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 4,
+      "old_total": 4,
+      "removed": [],
+      "unchanged": [
+        "nft_ruleset_niceos.nft",
+        "nftables-1.1.6.tar.xz",
+        "nftables.conf",
+        "nftables.service"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": "e8577705f4e3750c0ce4d5ab44eacaa77c781a271851f76a72644ac111a71ec7",
+      "exists_in_core": true,
+      "new_sha256": "e8577705f4e3750c0ce4d5ab44eacaa77c781a271851f76a72644ac111a71ec7",
+      "old_lock_sha256": "e8577705f4e3750c0ce4d5ab44eacaa77c781a271851f76a72644ac111a71ec7"
+    },
+    "spec_file": "nftables.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "nftables",
+  "run_id": "20260427T175349Z"
+}

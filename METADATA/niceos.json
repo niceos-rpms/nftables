@@ -1,0 +1,158 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:nftables:nftables:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "autoconf",
+      "automake",
+      "bison",
+      "flex",
+      "gcc",
+      "gmp-devel",
+      "iptables-devel",
+      "jansson-devel",
+      "libedit-devel",
+      "libmnl-devel",
+      "libnftnl-devel",
+      "libtool",
+      "make",
+      "pkgconfig",
+      "python3-devel",
+      "readline-devel",
+      "systemd-devel"
+    ],
+    "Requires": [
+      "gmp",
+      "iptables-libs",
+      "jansson",
+      "libedit",
+      "libmnl",
+      "libnftnl",
+      "nftables(x86-64) = 1.1.6-1",
+      "nftables-libs(x86-64) = 1.1.6-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/nftables@1.1.6-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "b1c85cd7e03fae3062c38a48911e066a90356e0d85559aa53832145510d2ba67",
+  "metadata_format": 2,
+  "package_dir": "nftables",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/nftables.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "nftables-1.1.6.tar.xz",
+        "gost12": "65f9238c3b9e77687fd13ff670e6b61370cff4ef104bba21159c66872d9432ed",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "nftables-1.1.6.tar.xz",
+        "remote_url": "https://www.netfilter.org/pub/nftables/nftables-1.1.6.tar.xz",
+        "sha256": "372931bda8556b310636a2f9020adc710f9bab66f47efe0ce90bff800ac2530c",
+        "size": 1025092,
+        "token": "https://www.netfilter.org/pub/nftables/nftables-1.1.6.tar.xz",
+        "wanted": "nftables-1.1.6.tar.xz"
+      },
+      {
+        "dst_name": "nftables.service",
+        "gost12": "aa4489dc1b74b7a226e0f6cd3913af4b558b5d6b1bd53d5c6f0c7c0df79ef772",
+        "index": 1,
+        "kind": "Source",
+        "pool_path": "nftables.service",
+        "remote_url": "https://raw.githubusercontent.com/vmware/photon/refs/heads/master/SPECS/nftables/nftables.service",
+        "sha256": "7ba669393cbf878df73e3d072fc3db589fd54d18d1bcd3c6fa868c0c329268ec",
+        "size": 420,
+        "token": "https://raw.githubusercontent.com/vmware/photon/refs/heads/master/SPECS/nftables/nftables.service",
+        "wanted": "nftables.service"
+      },
+      {
+        "dst_name": "nftables.conf",
+        "gost12": "f24db232b6a1088866e6cef1681e4156d971795d7de4e1b43bedf4ace4e6015d",
+        "index": 2,
+        "kind": "Source",
+        "pool_path": "nftables.conf",
+        "remote_url": "https://raw.githubusercontent.com/vmware/photon/refs/heads/master/SPECS/nftables/nftables.conf",
+        "sha256": "ff0629fd44df524b656e50c06478ff810c7180f52d69440f4ad8092f63bed322",
+        "size": 673,
+        "token": "https://raw.githubusercontent.com/vmware/photon/refs/heads/master/SPECS/nftables/nftables.conf",
+        "wanted": "nftables.conf"
+      },
+      {
+        "dst_name": "nft_ruleset_niceos.nft",
+        "gost12": "ba160a48efeb4aec031e16a6b7453916d9f37cbd82f10023c5413cd7d9aa36d1",
+        "index": 3,
+        "kind": "Source",
+        "pool_path": "nft_ruleset_niceos.nft",
+        "remote_url": null,
+        "sha256": "5ddd9f844c8dce7383153c64770053dd128ebe4164cdbe6a42bfec163c98fa58",
+        "size": 2234,
+        "token": "nft_ruleset_niceos.nft",
+        "wanted": "nft_ruleset_niceos.nft"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 4,
+    "total": 4
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "1.1.6-1",
+    "gost12": "536ec8e49a96221c9aeaad6ef8641b6c4b46f86aab5221eaeec32079492a8897",
+    "license": "GPL-2.0-only",
+    "name_tag": "nftables",
+    "preprocessed_sha256": "1e08c48c8cfc0345d2032e868bd0fe3e13ccef4de18da88ab74285659a97b48a",
+    "release": "1",
+    "sha256": "e8577705f4e3750c0ce4d5ab44eacaa77c781a271851f76a72644ac111a71ec7",
+    "summary": "nftables is a tool for configuring firewall rules in the Linux kernel",
+    "url": "https://netfilter.org/projects/nftables",
+    "version": "1.1.6"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "netfilter.org",
+      "raw.githubusercontent.com",
+      "www.netfilter.org"
+    ]
+  }
+}
